@@ -1,6 +1,16 @@
 # microSpotify
 
-A reproduction of a project I built before.
+A Spotify-style Android app in Kotlin and Jetpack Compose, backed by a small Ktor REST API that serves
+the home feed, playlists and audio files. Work in progress: the home feed and navigation are done,
+the playlist screen, favorites and the player are next (see [Progress](#progress)).
+
+![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF) ![Jetpack Compose](https://img.shields.io/badge/Jetpack-Compose-4285F4) ![Ktor](https://img.shields.io/badge/Ktor-2.3-087CFA)
+
+## Highlights
+
+- **MVVM on Android**: ViewModel with coroutines and StateFlow, a repository layer and Hilt dependency injection.
+- **Networking**: Retrofit and Gson against the Ktor (Netty) backend, with album covers loaded through Coil.
+- **Navigation**: bottom navigation and Safe Args to pass the selected album to the playlist screen.
 
 ## Tech stack
 
